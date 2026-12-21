@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "vortexia_optimizer",
+  "version": "0.2.0",
+  "name": "Vortexia Optimizer",
+  "description": "Powered by VORTEXIA DEVELOPMENT",
+  "authors": ["VORTEXIA DEVELOPMENT"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.vortexia.optimizer.VortexiaClient"] },
+  "mixins": ["vortexia_optimizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.2", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

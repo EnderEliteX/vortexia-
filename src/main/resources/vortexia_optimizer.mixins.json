@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.vortexia.optimizer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityRenderDispatcherMixin", "ParticleEngineMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
